@@ -9,9 +9,9 @@ from netmiko.exceptions import (
 
 DEVICE = {
     "device_type": "cisco_xe",
-    "host": "10.10.20.48",       # Update with sandbox IP
-    "username": "developer",      # Update with sandbox credentials
-    "password": "C1sco12345",     # Update with sandbox credentials
+    "host": "10.10.20.48",       # Cat8kv sandbox (VPN required)
+    "username": "developer",
+    "password": "C1sco12345",
     "port": 22,
 }
 
